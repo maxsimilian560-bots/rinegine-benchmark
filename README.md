@@ -69,47 +69,47 @@ N=500 000 · clang++ `-O3 -march=native` · логарифмическая шк�
 <!-- include: list/full/result.md -->
 | Operation | RG::K::LIST | std::list | std::forward_list | boost::list | eastl::list |
 |---|---|---|---|---|---|
-| **push_back** | 8.30 ms | 58.23 ms | 46.35 ms | 4.86 ms | 43.11 ms |
-| **push_back_mean** | 8.85 ms | 52.20 ms | 53.82 ms | 4.95 ms | 55.10 ms |
-| **push_back_median** | 8.59 ms | 50.37 ms | 51.31 ms | 4.86 ms | 52.55 ms |
-| **push_back_stddev** | 1.02 ms | 6.75 ms | 8.15 ms | 0.31 ms | 10.33 ms |
+| **push_back** | 7.88 ms | 45.56 ms | 52.69 ms | 4.41 ms | 44.94 ms |
+| **push_back_mean** | 8.27 ms | 48.43 ms | 45.13 ms | 4.60 ms | 47.52 ms |
+| **push_back_median** | 8.09 ms | 47.13 ms | 44.50 ms | 4.52 ms | 45.25 ms |
+| **push_back_stddev** | 0.50 ms | 3.66 ms | 2.88 ms | 0.22 ms | 6.35 ms |
 | **push_back_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **push_front** | 8.23 ms | 33.35 ms | 29.76 ms | 5.31 ms | 31.61 ms |
-| **push_front_mean** | 8.66 ms | 32.02 ms | 30.98 ms | 5.52 ms | 30.64 ms |
-| **push_front_median** | 8.27 ms | 29.91 ms | 30.12 ms | 5.22 ms | 30.19 ms |
-| **push_front_stddev** | 1.18 ms | 4.31 ms | 3.06 ms | 0.71 ms | 2.74 ms |
+| **push_front** | 7.99 ms | 30.05 ms | 31.79 ms | 5.07 ms | 32.65 ms |
+| **push_front_mean** | 7.76 ms | 29.80 ms | 33.31 ms | 5.77 ms | 30.94 ms |
+| **push_front_median** | 7.85 ms | 30.15 ms | 32.99 ms | 5.38 ms | 30.04 ms |
+| **push_front_stddev** | 0.25 ms | 1.40 ms | 4.41 ms | 1.14 ms | 2.36 ms |
 | **push_front_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **insert_middle** | 6.34 ms | 15.80 ms | 15.68 ms | 2.73 ms | 17.55 ms |
-| **insert_middle_mean** | 4.88 ms | 16.25 ms | 15.40 ms | 2.49 ms | 16.15 ms |
-| **insert_middle_median** | 4.68 ms | 15.87 ms | 15.59 ms | 2.41 ms | 15.85 ms |
-| **insert_middle_stddev** | 0.60 ms | 0.90 ms | 0.75 ms | 0.14 ms | 0.83 ms |
+| **insert_middle** | 5.78 ms | 16.28 ms | 20.57 ms | 2.78 ms | 15.58 ms |
+| **insert_middle_mean** | 4.98 ms | 16.01 ms | 16.96 ms | 2.67 ms | 15.79 ms |
+| **insert_middle_median** | 5.07 ms | 15.83 ms | 16.59 ms | 2.63 ms | 15.81 ms |
+| **insert_middle_stddev** | 0.46 ms | 0.63 ms | 1.43 ms | 0.29 ms | 0.61 ms |
 | **insert_middle_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **erase_middle** | 4.54 ms | 15.57 ms | 26.91 ms | 2.60 ms | 24.83 ms |
-| **erase_middle_mean** | 4.68 ms | 15.86 ms | 18.71 ms | 3.06 ms | 17.26 ms |
-| **erase_middle_median** | 4.48 ms | 15.50 ms | 16.37 ms | 3.02 ms | 16.13 ms |
-| **erase_middle_stddev** | 0.58 ms | 1.14 ms | 4.23 ms | 0.46 ms | 2.81 ms |
+| **erase_middle** | 4.65 ms | 21.62 ms | 21.06 ms | 2.89 ms | 18.95 ms |
+| **erase_middle_mean** | 4.72 ms | 22.97 ms | 21.38 ms | 2.64 ms | 22.40 ms |
+| **erase_middle_median** | 4.62 ms | 23.66 ms | 21.54 ms | 2.49 ms | 22.14 ms |
+| **erase_middle_stddev** | 0.27 ms | 1.50 ms | 1.16 ms | 0.43 ms | 2.51 ms |
 | **erase_middle_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **iterate** | 2.58 ms | 2.74 ms | 2.76 ms | 2.36 ms | 2.82 ms |
-| **iterate_mean** | 2.47 ms | 2.63 ms | 2.70 ms | 2.15 ms | 2.50 ms |
-| **iterate_median** | 2.40 ms | 2.60 ms | 2.71 ms | 2.08 ms | 2.42 ms |
-| **iterate_stddev** | 0.21 ms | 0.18 ms | 0.23 ms | 0.31 ms | 0.16 ms |
+| **iterate** | 2.27 ms | 2.28 ms | 2.46 ms | 1.87 ms | 2.76 ms |
+| **iterate_mean** | 2.29 ms | 2.53 ms | 2.64 ms | 1.84 ms | 2.70 ms |
+| **iterate_median** | 2.25 ms | 2.55 ms | 2.46 ms | 1.80 ms | 2.69 ms |
+| **iterate_stddev** | 0.10 ms | 0.13 ms | 0.63 ms | 0.08 ms | 0.12 ms |
 | **iterate_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **clear** | 8.52 ms | 32.23 ms | 32.31 ms | 5.80 ms | 34.88 ms |
-| **clear_mean** | 9.06 ms | 32.62 ms | 36.09 ms | 4.97 ms | 33.42 ms |
-| **clear_median** | 8.49 ms | 31.53 ms | 34.25 ms | 4.86 ms | 33.26 ms |
-| **clear_stddev** | 1.09 ms | 2.98 ms | 5.49 ms | 0.33 ms | 2.12 ms |
+| **clear** | 8.78 ms | 45.67 ms | 43.09 ms | 4.71 ms | 41.96 ms |
+| **clear_mean** | 8.55 ms | 44.90 ms | 47.38 ms | 4.83 ms | 42.86 ms |
+| **clear_median** | 8.50 ms | 44.87 ms | 43.64 ms | 4.70 ms | 42.36 ms |
+| **clear_stddev** | 0.66 ms | 2.58 ms | 8.14 ms | 0.39 ms | 2.58 ms |
 | **clear_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **push_back** | **boost::list** (4.86 ms) | **RG::K::LIST** (8.30 ms) | **eastl::list** (43.11 ms) |
-| **push_front** | **boost::list** (5.31 ms) | **RG::K::LIST** (8.23 ms) | **std::forward_list** (29.76 ms) |
-| **insert_middle** | **boost::list** (2.73 ms) | **RG::K::LIST** (6.34 ms) | **std::forward_list** (15.68 ms) |
-| **erase_middle** | **boost::list** (2.60 ms) | **RG::K::LIST** (4.54 ms) | **std::list** (15.57 ms) |
-| **iterate** | **boost::list** (2.36 ms) | **RG::K::LIST** (2.58 ms) | **std::list** (2.74 ms) |
-| **clear** | **boost::list** (5.80 ms) | **RG::K::LIST** (8.52 ms) | **std::list** (32.23 ms) |
+| **push_back** | **boost::list** (4.41 ms) | **RG::K::LIST** (7.88 ms) | **eastl::list** (44.94 ms) |
+| **push_front** | **boost::list** (5.07 ms) | **RG::K::LIST** (7.99 ms) | **std::list** (30.05 ms) |
+| **insert_middle** | **boost::list** (2.78 ms) | **RG::K::LIST** (5.78 ms) | **eastl::list** (15.58 ms) |
+| **erase_middle** | **boost::list** (2.89 ms) | **RG::K::LIST** (4.65 ms) | **eastl::list** (18.95 ms) |
+| **iterate** | **boost::list** (1.87 ms) | **RG::K::LIST** (2.27 ms) | **std::list** (2.28 ms) |
+| **clear** | **boost::list** (4.71 ms) | **RG::K::LIST** (8.78 ms) | **eastl::list** (41.96 ms) |
 
 <!-- endinclude -->
 
@@ -167,23 +167,23 @@ N=500 000 · clang++ `-O3 -march=native` · логарифмическая шк�
 <!-- include: list/fast/result.md -->
 | Operation | RG::K::LIST | std::list | std::forward_list | boost::list | eastl::list |
 |---|---|---|---|---|---|
-| **push_back** | 8.75 ms | 48.62 ms | 50.63 ms | 7.37 ms | 43.93 ms |
-| **push_front** | 8.12 ms | 30.58 ms | 32.42 ms | 5.27 ms | 27.68 ms |
-| **insert_middle** | 4.41 ms | 15.95 ms | 23.51 ms | 2.67 ms | 15.56 ms |
-| **erase_middle** | 4.53 ms | 23.46 ms | 21.74 ms | 2.29 ms | 19.29 ms |
-| **iterate** | 2.28 ms | 2.45 ms | 2.50 ms | 1.98 ms | 2.28 ms |
-| **clear** | 8.81 ms | 49.53 ms | 50.09 ms | 5.35 ms | 43.18 ms |
+| **push_back** | 11.08 ms | 47.20 ms | 44.80 ms | 5.38 ms | 47.33 ms |
+| **push_front** | 8.25 ms | 33.49 ms | 38.14 ms | 4.94 ms | 28.75 ms |
+| **insert_middle** | 6.10 ms | 14.69 ms | 14.77 ms | 2.48 ms | 15.69 ms |
+| **erase_middle** | 4.57 ms | 21.05 ms | 22.13 ms | 2.52 ms | 18.36 ms |
+| **iterate** | 2.19 ms | 2.39 ms | 2.28 ms | 2.06 ms | 2.27 ms |
+| **clear** | 8.05 ms | 40.49 ms | 68.68 ms | 4.96 ms | 56.42 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **push_back** | **boost::list** (7.37 ms) | **RG::K::LIST** (8.75 ms) | **eastl::list** (43.93 ms) |
-| **push_front** | **boost::list** (5.27 ms) | **RG::K::LIST** (8.12 ms) | **eastl::list** (27.68 ms) |
-| **insert_middle** | **boost::list** (2.67 ms) | **RG::K::LIST** (4.41 ms) | **eastl::list** (15.56 ms) |
-| **erase_middle** | **boost::list** (2.29 ms) | **RG::K::LIST** (4.53 ms) | **eastl::list** (19.29 ms) |
-| **iterate** | **boost::list** (1.98 ms) | **RG::K::LIST** (2.28 ms) | **eastl::list** (2.28 ms) |
-| **clear** | **boost::list** (5.35 ms) | **RG::K::LIST** (8.81 ms) | **eastl::list** (43.18 ms) |
+| **push_back** | **boost::list** (5.38 ms) | **RG::K::LIST** (11.08 ms) | **std::forward_list** (44.80 ms) |
+| **push_front** | **boost::list** (4.94 ms) | **RG::K::LIST** (8.25 ms) | **eastl::list** (28.75 ms) |
+| **insert_middle** | **boost::list** (2.48 ms) | **RG::K::LIST** (6.10 ms) | **std::list** (14.69 ms) |
+| **erase_middle** | **boost::list** (2.52 ms) | **RG::K::LIST** (4.57 ms) | **eastl::list** (18.36 ms) |
+| **iterate** | **boost::list** (2.06 ms) | **RG::K::LIST** (2.19 ms) | **eastl::list** (2.27 ms) |
+| **clear** | **boost::list** (4.96 ms) | **RG::K::LIST** (8.05 ms) | **std::list** (40.49 ms) |
 
 <!-- endinclude -->
 
@@ -240,35 +240,35 @@ in-place расширением последнего блока — против
 <!-- include: allocator/full/result.md -->
 | Operation | RG::K::Allocator | ::operator new | malloc | boost::pool | eastl::allocator |
 |---|---|---|---|---|---|
-| **alloc_dealloc_64** | 1.82 ms | 3.39 ms | 2.18 ms | 12.02 ms | 3.29 ms |
-| **alloc_dealloc_64_mean** | 1.77 ms | 3.13 ms | 2.48 ms | 12.12 ms | 3.32 ms |
-| **alloc_dealloc_64_median** | 1.82 ms | 3.03 ms | 2.43 ms | 11.62 ms | 3.30 ms |
-| **alloc_dealloc_64_stddev** | 0.13 ms | 0.27 ms | 0.25 ms | 1.89 ms | 0.23 ms |
+| **alloc_dealloc_64** | 1.82 ms | 3.05 ms | 2.47 ms | 11.06 ms | 3.27 ms |
+| **alloc_dealloc_64_mean** | 1.68 ms | 3.04 ms | 2.37 ms | 11.61 ms | 3.06 ms |
+| **alloc_dealloc_64_median** | 1.67 ms | 3.04 ms | 2.36 ms | 11.05 ms | 3.07 ms |
+| **alloc_dealloc_64_stddev** | 0.08 ms | 0.15 ms | 0.10 ms | 2.01 ms | 0.16 ms |
 | **alloc_dealloc_64_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **alloc_dealloc_1k** | 0.77 ms | 1.54 ms | 1.26 ms | 32.01 ms | 1.52 ms |
-| **alloc_dealloc_1k_mean** | 0.86 ms | 1.47 ms | 1.28 ms | 34.52 ms | 1.77 ms |
-| **alloc_dealloc_1k_median** | 0.86 ms | 1.48 ms | 1.24 ms | 32.55 ms | 1.72 ms |
-| **alloc_dealloc_1k_stddev** | 0.07 ms | 0.09 ms | 0.15 ms | 4.66 ms | 0.21 ms |
+| **alloc_dealloc_1k** | 0.81 ms | 1.53 ms | 1.17 ms | 33.24 ms | 1.65 ms |
+| **alloc_dealloc_1k_mean** | 0.83 ms | 1.47 ms | 1.22 ms | 35.06 ms | 1.55 ms |
+| **alloc_dealloc_1k_median** | 0.82 ms | 1.45 ms | 1.18 ms | 33.14 ms | 1.57 ms |
+| **alloc_dealloc_1k_stddev** | 0.05 ms | 0.10 ms | 0.09 ms | 5.08 ms | 0.09 ms |
 | **alloc_dealloc_1k_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **alloc_dealloc_mixed** | 0.95 ms | 3.18 ms | 2.81 ms | 38.82 ms | 3.07 ms |
-| **alloc_dealloc_mixed_mean** | 0.94 ms | 2.57 ms | 2.53 ms | 38.28 ms | 2.80 ms |
-| **alloc_dealloc_mixed_median** | 0.93 ms | 2.52 ms | 2.33 ms | 39.01 ms | 2.63 ms |
-| **alloc_dealloc_mixed_stddev** | 0.04 ms | 0.25 ms | 0.44 ms | 3.26 ms | 0.35 ms |
+| **alloc_dealloc_mixed** | 1.06 ms | 3.12 ms | 2.78 ms | 37.56 ms | 3.34 ms |
+| **alloc_dealloc_mixed_mean** | 0.97 ms | 2.75 ms | 2.40 ms | 43.49 ms | 2.84 ms |
+| **alloc_dealloc_mixed_median** | 0.97 ms | 2.61 ms | 2.28 ms | 40.59 ms | 2.77 ms |
+| **alloc_dealloc_mixed_stddev** | 0.05 ms | 0.31 ms | 0.38 ms | 8.98 ms | 0.25 ms |
 | **alloc_dealloc_mixed_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **alloc_batch** | 0.09 ms | 1.24 ms | 1.04 ms | 0.54 ms | 1.11 ms |
-| **alloc_batch_mean** | 0.09 ms | 1.22 ms | 1.07 ms | 0.53 ms | 1.13 ms |
-| **alloc_batch_median** | 0.09 ms | 1.16 ms | 1.08 ms | 0.52 ms | 1.11 ms |
-| **alloc_batch_stddev** | 0.00 ms | 0.21 ms | 0.04 ms | 0.04 ms | 0.07 ms |
+| **alloc_batch** | 0.09 ms | 1.09 ms | 1.07 ms | 0.53 ms | 1.21 ms |
+| **alloc_batch_mean** | 0.09 ms | 1.30 ms | 1.18 ms | 0.56 ms | 1.17 ms |
+| **alloc_batch_median** | 0.09 ms | 1.21 ms | 1.17 ms | 0.56 ms | 1.15 ms |
+| **alloc_batch_stddev** | 0.01 ms | 0.25 ms | 0.09 ms | 0.04 ms | 0.05 ms |
 | **alloc_batch_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **alloc_dealloc_64** | **RG::K::Allocator** (1.82 ms) | **malloc** (2.18 ms) | **eastl::allocator** (3.29 ms) |
-| **alloc_dealloc_1k** | **RG::K::Allocator** (0.77 ms) | **malloc** (1.26 ms) | **eastl::allocator** (1.52 ms) |
-| **alloc_dealloc_mixed** | **RG::K::Allocator** (0.95 ms) | **malloc** (2.81 ms) | **eastl::allocator** (3.07 ms) |
-| **alloc_batch** | **RG::K::Allocator** (0.09 ms) | **boost::pool** (0.54 ms) | **malloc** (1.04 ms) |
+| **alloc_dealloc_64** | **RG::K::Allocator** (1.82 ms) | **malloc** (2.47 ms) | **::operator new** (3.05 ms) |
+| **alloc_dealloc_1k** | **RG::K::Allocator** (0.81 ms) | **malloc** (1.17 ms) | **::operator new** (1.53 ms) |
+| **alloc_dealloc_mixed** | **RG::K::Allocator** (1.06 ms) | **malloc** (2.78 ms) | **::operator new** (3.12 ms) |
+| **alloc_batch** | **RG::K::Allocator** (0.09 ms) | **boost::pool** (0.53 ms) | **malloc** (1.07 ms) |
 
 <!-- endinclude -->
 
@@ -278,19 +278,19 @@ in-place расширением последнего блока — против
 <!-- include: allocator/fast/result.md -->
 | Operation | RG::K::Allocator | ::operator new | malloc | boost::pool | eastl::allocator |
 |---|---|---|---|---|---|
-| **alloc_dealloc_64** | 1.69 ms | 2.95 ms | 2.43 ms | 13.56 ms | 3.35 ms |
-| **alloc_dealloc_1k** | 0.82 ms | 1.42 ms | 1.12 ms | 31.78 ms | 1.49 ms |
-| **alloc_dealloc_mixed** | 1.05 ms | 2.94 ms | 2.81 ms | 34.93 ms | 2.85 ms |
-| **alloc_batch** | 0.10 ms | 1.12 ms | 1.46 ms | 0.69 ms | 1.19 ms |
+| **alloc_dealloc_64** | 1.78 ms | 3.66 ms | 2.47 ms | 11.37 ms | 3.03 ms |
+| **alloc_dealloc_1k** | 0.74 ms | 1.40 ms | 1.11 ms | 31.52 ms | 1.52 ms |
+| **alloc_dealloc_mixed** | 1.01 ms | 3.00 ms | 2.62 ms | 37.40 ms | 2.87 ms |
+| **alloc_batch** | 0.09 ms | 1.23 ms | 1.16 ms | 0.51 ms | 1.22 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **alloc_dealloc_64** | **RG::K::Allocator** (1.69 ms) | **malloc** (2.43 ms) | **::operator new** (2.95 ms) |
-| **alloc_dealloc_1k** | **RG::K::Allocator** (0.82 ms) | **malloc** (1.12 ms) | **::operator new** (1.42 ms) |
-| **alloc_dealloc_mixed** | **RG::K::Allocator** (1.05 ms) | **malloc** (2.81 ms) | **eastl::allocator** (2.85 ms) |
-| **alloc_batch** | **RG::K::Allocator** (0.10 ms) | **boost::pool** (0.69 ms) | **::operator new** (1.12 ms) |
+| **alloc_dealloc_64** | **RG::K::Allocator** (1.78 ms) | **malloc** (2.47 ms) | **eastl::allocator** (3.03 ms) |
+| **alloc_dealloc_1k** | **RG::K::Allocator** (0.74 ms) | **malloc** (1.11 ms) | **::operator new** (1.40 ms) |
+| **alloc_dealloc_mixed** | **RG::K::Allocator** (1.01 ms) | **malloc** (2.62 ms) | **eastl::allocator** (2.87 ms) |
+| **alloc_batch** | **RG::K::Allocator** (0.09 ms) | **boost::pool** (0.51 ms) | **malloc** (1.16 ms) |
 
 <!-- endinclude -->
 
@@ -322,47 +322,47 @@ Rinegine::Kernel::String Benchmark
 <!-- include: string/full/result.md -->
 | Operation | RG::K::String | std::string | boost::string | eastl::string |
 |---|---|---|---|---|
-| **append_char** | 1.22 ms | 2.09 ms | 2.51 ms | 2.31 ms |
-| **append_char_mean** | 1.20 ms | 2.42 ms | 2.65 ms | 2.27 ms |
-| **append_char_median** | 1.20 ms | 2.37 ms | 2.62 ms | 2.28 ms |
-| **append_char_stddev** | 0.02 ms | 0.38 ms | 0.16 ms | 0.15 ms |
+| **append_char** | 1.13 ms | 2.20 ms | 2.50 ms | 2.42 ms |
+| **append_char_mean** | 1.13 ms | 2.18 ms | 2.75 ms | 2.29 ms |
+| **append_char_median** | 1.13 ms | 2.16 ms | 2.72 ms | 2.31 ms |
+| **append_char_stddev** | 0.01 ms | 0.15 ms | 0.28 ms | 0.14 ms |
 | **append_char_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **append_str** | 0.31 ms | 2.77 ms | 6.17 ms | 0.57 ms |
-| **append_str_mean** | 0.33 ms | 3.15 ms | 6.99 ms | 0.59 ms |
-| **append_str_median** | 0.33 ms | 3.02 ms | 6.94 ms | 0.58 ms |
-| **append_str_stddev** | 0.02 ms | 0.44 ms | 0.53 ms | 0.04 ms |
+| **append_str** | 0.31 ms | 3.08 ms | 6.06 ms | 0.64 ms |
+| **append_str_mean** | 0.34 ms | 2.82 ms | 7.48 ms | 0.62 ms |
+| **append_str_median** | 0.33 ms | 2.86 ms | 6.91 ms | 0.62 ms |
+| **append_str_stddev** | 0.03 ms | 0.21 ms | 1.42 ms | 0.05 ms |
 | **append_str_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **construct** | 0.86 ms | 0.04 ms | 1.88 ms | 0.87 ms |
-| **construct_mean** | 0.87 ms | 0.02 ms | 2.08 ms | 0.88 ms |
-| **construct_median** | 0.87 ms | 0.02 ms | 1.99 ms | 0.88 ms |
-| **construct_stddev** | 0.05 ms | 0.01 ms | 0.24 ms | 0.05 ms |
+| **construct** | 0.75 ms | 0.02 ms | 1.94 ms | 0.86 ms |
+| **construct_mean** | 0.79 ms | 0.02 ms | 2.04 ms | 0.93 ms |
+| **construct_median** | 0.78 ms | 0.02 ms | 1.96 ms | 0.87 ms |
+| **construct_stddev** | 0.04 ms | 0.00 ms | 0.14 ms | 0.18 ms |
 | **construct_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **copy** | 3.89 ms | 1.02 ms | 1.41 ms | 1.08 ms |
-| **copy_mean** | 6.82 ms | 1.02 ms | 1.50 ms | 1.20 ms |
-| **copy_median** | 3.74 ms | 1.02 ms | 1.49 ms | 1.15 ms |
-| **copy_stddev** | 9.79 ms | 0.05 ms | 0.07 ms | 0.24 ms |
+| **copy** | 4.13 ms | 1.16 ms | 1.47 ms | 1.30 ms |
+| **copy_mean** | 15.72 ms | 1.07 ms | 1.46 ms | 1.10 ms |
+| **copy_median** | 4.18 ms | 1.05 ms | 1.48 ms | 1.08 ms |
+| **copy_stddev** | 32.22 ms | 0.05 ms | 0.07 ms | 0.10 ms |
 | **copy_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **find** | 130.85 ms | 4.57 ms | 90.59 ms | 95.65 ms |
-| **find_mean** | 131.76 ms | 4.72 ms | 85.77 ms | 96.77 ms |
-| **find_median** | 131.10 ms | 4.62 ms | 85.60 ms | 90.81 ms |
-| **find_stddev** | 7.43 ms | 0.27 ms | 2.86 ms | 17.06 ms |
+| **find** | 132.23 ms | 4.08 ms | 82.34 ms | 94.52 ms |
+| **find_mean** | 128.35 ms | 4.40 ms | 86.19 ms | 87.66 ms |
+| **find_median** | 128.64 ms | 4.31 ms | 83.80 ms | 85.42 ms |
+| **find_stddev** | 5.35 ms | 0.38 ms | 7.26 ms | 6.01 ms |
 | **find_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **iterate** | 0.25 ms | 0.25 ms | 0.25 ms | 0.25 ms |
-| **iterate_mean** | 0.25 ms | 0.25 ms | 0.25 ms | 0.27 ms |
-| **iterate_median** | 0.25 ms | 0.25 ms | 0.25 ms | 0.25 ms |
-| **iterate_stddev** | 0.00 ms | 0.00 ms | 0.00 ms | 0.04 ms |
+| **iterate** | 0.26 ms | 0.25 ms | 0.25 ms | 0.25 ms |
+| **iterate_mean** | 0.25 ms | 0.25 ms | 0.26 ms | 0.25 ms |
+| **iterate_median** | 0.25 ms | 0.25 ms | 0.26 ms | 0.25 ms |
+| **iterate_stddev** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 | **iterate_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **append_char** | **RG::K::String** (1.22 ms) | **std::string** (2.09 ms) | **eastl::string** (2.31 ms) |
-| **append_str** | **RG::K::String** (0.31 ms) | **eastl::string** (0.57 ms) | **std::string** (2.77 ms) |
-| **construct** | **std::string** (0.04 ms) | **RG::K::String** (0.86 ms) | **eastl::string** (0.87 ms) |
-| **copy** | **std::string** (1.02 ms) | **eastl::string** (1.08 ms) | **boost::string** (1.41 ms) |
-| **find** | **std::string** (4.57 ms) | **boost::string** (90.59 ms) | **eastl::string** (95.65 ms) |
-| **iterate** | **eastl::string** (0.25 ms) | **std::string** (0.25 ms) | **RG::K::String** (0.25 ms) |
+| **append_char** | **RG::K::String** (1.13 ms) | **std::string** (2.20 ms) | **eastl::string** (2.42 ms) |
+| **append_str** | **RG::K::String** (0.31 ms) | **eastl::string** (0.64 ms) | **std::string** (3.08 ms) |
+| **construct** | **std::string** (0.02 ms) | **RG::K::String** (0.75 ms) | **eastl::string** (0.86 ms) |
+| **copy** | **std::string** (1.16 ms) | **eastl::string** (1.30 ms) | **boost::string** (1.47 ms) |
+| **find** | **std::string** (4.08 ms) | **boost::string** (82.34 ms) | **eastl::string** (94.52 ms) |
+| **iterate** | **eastl::string** (0.25 ms) | **std::string** (0.25 ms) | **boost::string** (0.25 ms) |
 
 <!-- endinclude -->
 
@@ -372,23 +372,23 @@ Rinegine::Kernel::String Benchmark
 <!-- include: string/fast/result.md -->
 | Operation | RG::K::String | std::string | boost::string | eastl::string |
 |---|---|---|---|---|
-| **append_char** | 1.18 ms | 1.92 ms | 3.75 ms | 2.10 ms |
-| **append_str** | 0.32 ms | 3.14 ms | 6.69 ms | 0.59 ms |
-| **construct** | 0.81 ms | 0.02 ms | 2.10 ms | 0.89 ms |
-| **copy** | 35.00 ms | 1.09 ms | 1.53 ms | 1.28 ms |
-| **find** | 132.04 ms | 4.29 ms | 85.89 ms | 88.36 ms |
-| **iterate** | 0.26 ms | 0.26 ms | 0.26 ms | 0.26 ms |
+| **append_char** | 1.13 ms | 2.11 ms | 2.56 ms | 2.25 ms |
+| **append_str** | 0.35 ms | 3.16 ms | 7.47 ms | 0.63 ms |
+| **construct** | 0.77 ms | 0.03 ms | 2.31 ms | 1.01 ms |
+| **copy** | 26.97 ms | 1.53 ms | 1.49 ms | 1.08 ms |
+| **find** | 136.61 ms | 4.47 ms | 83.32 ms | 92.65 ms |
+| **iterate** | 0.25 ms | 0.26 ms | 0.26 ms | 0.25 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **append_char** | **RG::K::String** (1.18 ms) | **std::string** (1.92 ms) | **eastl::string** (2.10 ms) |
-| **append_str** | **RG::K::String** (0.32 ms) | **eastl::string** (0.59 ms) | **std::string** (3.14 ms) |
-| **construct** | **std::string** (0.02 ms) | **RG::K::String** (0.81 ms) | **eastl::string** (0.89 ms) |
-| **copy** | **std::string** (1.09 ms) | **eastl::string** (1.28 ms) | **boost::string** (1.53 ms) |
-| **find** | **std::string** (4.29 ms) | **boost::string** (85.89 ms) | **eastl::string** (88.36 ms) |
-| **iterate** | **eastl::string** (0.26 ms) | **std::string** (0.26 ms) | **boost::string** (0.26 ms) |
+| **append_char** | **RG::K::String** (1.13 ms) | **std::string** (2.11 ms) | **eastl::string** (2.25 ms) |
+| **append_str** | **RG::K::String** (0.35 ms) | **eastl::string** (0.63 ms) | **std::string** (3.16 ms) |
+| **construct** | **std::string** (0.03 ms) | **RG::K::String** (0.77 ms) | **eastl::string** (1.01 ms) |
+| **copy** | **eastl::string** (1.08 ms) | **boost::string** (1.49 ms) | **std::string** (1.53 ms) |
+| **find** | **std::string** (4.47 ms) | **boost::string** (83.32 ms) | **eastl::string** (92.65 ms) |
+| **iterate** | **RG::K::String** (0.25 ms) | **eastl::string** (0.25 ms) | **std::string** (0.26 ms) |
 
 <!-- endinclude -->
 
@@ -421,47 +421,47 @@ memcpy для тривиальных типов) против `std::vector`,
 <!-- include: array/full/result.md -->
 | Operation | RG::K::Array | std::vector | boost::vector | eastl::vector |
 |---|---|---|---|---|
-| **push_back** | 0.89 ms | 4.13 ms | 7.04 ms | 0.72 ms |
-| **push_back_mean** | 0.92 ms | 4.37 ms | 7.08 ms | 0.73 ms |
-| **push_back_median** | 0.87 ms | 4.27 ms | 6.70 ms | 0.72 ms |
-| **push_back_stddev** | 0.14 ms | 0.31 ms | 1.14 ms | 0.04 ms |
+| **push_back** | 0.92 ms | 4.08 ms | 7.71 ms | 0.90 ms |
+| **push_back_mean** | 0.89 ms | 4.12 ms | 6.13 ms | 0.84 ms |
+| **push_back_median** | 0.88 ms | 4.09 ms | 5.89 ms | 0.82 ms |
+| **push_back_stddev** | 0.03 ms | 0.32 ms | 0.61 ms | 0.08 ms |
 | **push_back_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **push_back_reserved** | 0.93 ms | 0.41 ms | 1.33 ms | 0.47 ms |
-| **push_back_reserved_mean** | 0.88 ms | 0.45 ms | 1.36 ms | 0.43 ms |
-| **push_back_reserved_median** | 0.89 ms | 0.43 ms | 1.36 ms | 0.44 ms |
-| **push_back_reserved_stddev** | 0.03 ms | 0.07 ms | 0.07 ms | 0.02 ms |
+| **push_back_reserved** | 0.94 ms | 0.44 ms | 1.38 ms | 0.44 ms |
+| **push_back_reserved_mean** | 1.02 ms | 0.44 ms | 1.40 ms | 0.53 ms |
+| **push_back_reserved_median** | 1.02 ms | 0.44 ms | 1.40 ms | 0.51 ms |
+| **push_back_reserved_stddev** | 0.09 ms | 0.01 ms | 0.06 ms | 0.08 ms |
 | **push_back_reserved_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **iterate** | 1.28 ms | 1.29 ms | 1.27 ms | 1.30 ms |
-| **iterate_mean** | 1.31 ms | 1.30 ms | 1.39 ms | 1.29 ms |
-| **iterate_median** | 1.30 ms | 1.29 ms | 1.31 ms | 1.29 ms |
-| **iterate_stddev** | 0.04 ms | 0.03 ms | 0.21 ms | 0.01 ms |
+| **iterate** | 1.38 ms | 1.35 ms | 1.28 ms | 1.34 ms |
+| **iterate_mean** | 1.31 ms | 1.31 ms | 1.29 ms | 1.33 ms |
+| **iterate_median** | 1.29 ms | 1.30 ms | 1.29 ms | 1.33 ms |
+| **iterate_stddev** | 0.05 ms | 0.03 ms | 0.02 ms | 0.02 ms |
 | **iterate_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **copy** | 0.52 ms | 0.00 ms | 0.17 ms | 0.18 ms |
-| **copy_mean** | 0.77 ms | 0.00 ms | 0.21 ms | 0.19 ms |
+| **copy** | 0.60 ms | 0.00 ms | 0.21 ms | 0.19 ms |
+| **copy_mean** | 0.71 ms | 0.00 ms | 0.19 ms | 0.18 ms |
 | **copy_median** | 0.55 ms | 0.00 ms | 0.19 ms | 0.18 ms |
-| **copy_stddev** | 0.66 ms | 0.00 ms | 0.03 ms | 0.02 ms |
+| **copy_stddev** | 0.50 ms | 0.00 ms | 0.01 ms | 0.01 ms |
 | **copy_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **insert_middle** | 4.71 ms | 4.17 ms | 4.58 ms | 4.26 ms |
-| **insert_middle_mean** | 4.52 ms | 4.32 ms | 4.96 ms | 4.32 ms |
-| **insert_middle_median** | 4.57 ms | 4.27 ms | 4.98 ms | 4.23 ms |
-| **insert_middle_stddev** | 0.24 ms | 0.16 ms | 0.23 ms | 0.36 ms |
+| **insert_middle** | 4.13 ms | 4.35 ms | 4.66 ms | 4.72 ms |
+| **insert_middle_mean** | 4.30 ms | 4.30 ms | 4.72 ms | 4.27 ms |
+| **insert_middle_median** | 4.23 ms | 4.34 ms | 4.74 ms | 4.15 ms |
+| **insert_middle_stddev** | 0.25 ms | 0.15 ms | 0.17 ms | 0.31 ms |
 | **insert_middle_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **erase_middle** | 4.39 ms | 4.12 ms | 4.67 ms | 5.04 ms |
-| **erase_middle_mean** | 4.78 ms | 4.24 ms | 5.11 ms | 4.62 ms |
-| **erase_middle_median** | 4.56 ms | 4.15 ms | 5.05 ms | 4.55 ms |
-| **erase_middle_stddev** | 0.66 ms | 0.29 ms | 0.33 ms | 0.33 ms |
+| **erase_middle** | 4.14 ms | 5.19 ms | 4.90 ms | 4.71 ms |
+| **erase_middle_mean** | 4.52 ms | 4.37 ms | 4.90 ms | 4.36 ms |
+| **erase_middle_median** | 4.36 ms | 4.42 ms | 4.91 ms | 4.32 ms |
+| **erase_middle_stddev** | 0.35 ms | 0.36 ms | 0.12 ms | 0.22 ms |
 | **erase_middle_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **push_back** | **eastl::vector** (0.72 ms) | **RG::K::Array** (0.89 ms) | **std::vector** (4.13 ms) |
-| **push_back_reserved** | **std::vector** (0.41 ms) | **eastl::vector** (0.47 ms) | **RG::K::Array** (0.93 ms) |
-| **iterate** | **boost::vector** (1.27 ms) | **RG::K::Array** (1.28 ms) | **std::vector** (1.29 ms) |
-| **copy** | **std::vector** (0.00 ms) | **boost::vector** (0.17 ms) | **eastl::vector** (0.18 ms) |
-| **insert_middle** | **std::vector** (4.17 ms) | **eastl::vector** (4.26 ms) | **boost::vector** (4.58 ms) |
-| **erase_middle** | **std::vector** (4.12 ms) | **RG::K::Array** (4.39 ms) | **boost::vector** (4.67 ms) |
+| **push_back** | **eastl::vector** (0.90 ms) | **RG::K::Array** (0.92 ms) | **std::vector** (4.08 ms) |
+| **push_back_reserved** | **eastl::vector** (0.44 ms) | **std::vector** (0.44 ms) | **RG::K::Array** (0.94 ms) |
+| **iterate** | **boost::vector** (1.28 ms) | **eastl::vector** (1.34 ms) | **std::vector** (1.35 ms) |
+| **copy** | **std::vector** (0.00 ms) | **eastl::vector** (0.19 ms) | **boost::vector** (0.21 ms) |
+| **insert_middle** | **RG::K::Array** (4.13 ms) | **std::vector** (4.35 ms) | **boost::vector** (4.66 ms) |
+| **erase_middle** | **RG::K::Array** (4.14 ms) | **eastl::vector** (4.71 ms) | **boost::vector** (4.90 ms) |
 
 <!-- endinclude -->
 
@@ -471,23 +471,23 @@ memcpy для тривиальных типов) против `std::vector`,
 <!-- include: array/fast/result.md -->
 | Operation | RG::K::Array | std::vector | boost::vector | eastl::vector |
 |---|---|---|---|---|
-| **push_back** | 0.94 ms | 3.85 ms | 6.46 ms | 0.74 ms |
-| **push_back_reserved** | 0.86 ms | 0.44 ms | 1.35 ms | 0.41 ms |
-| **iterate** | 1.26 ms | 1.29 ms | 1.29 ms | 1.27 ms |
-| **copy** | 3.39 ms | 0.00 ms | 0.17 ms | 0.18 ms |
-| **insert_middle** | 4.08 ms | 4.13 ms | 4.90 ms | 4.11 ms |
-| **erase_middle** | 4.39 ms | 4.32 ms | 4.86 ms | 4.13 ms |
+| **push_back** | 0.86 ms | 4.28 ms | 6.44 ms | 0.72 ms |
+| **push_back_reserved** | 0.89 ms | 0.44 ms | 1.32 ms | 0.42 ms |
+| **iterate** | 1.27 ms | 1.29 ms | 1.28 ms | 1.26 ms |
+| **copy** | 1.85 ms | 0.00 ms | 0.18 ms | 0.17 ms |
+| **insert_middle** | 4.10 ms | 4.02 ms | 4.74 ms | 4.21 ms |
+| **erase_middle** | 4.23 ms | 4.14 ms | 4.90 ms | 4.28 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **push_back** | **eastl::vector** (0.74 ms) | **RG::K::Array** (0.94 ms) | **std::vector** (3.85 ms) |
-| **push_back_reserved** | **eastl::vector** (0.41 ms) | **std::vector** (0.44 ms) | **RG::K::Array** (0.86 ms) |
-| **iterate** | **RG::K::Array** (1.26 ms) | **eastl::vector** (1.27 ms) | **boost::vector** (1.29 ms) |
-| **copy** | **std::vector** (0.00 ms) | **boost::vector** (0.17 ms) | **eastl::vector** (0.18 ms) |
-| **insert_middle** | **RG::K::Array** (4.08 ms) | **eastl::vector** (4.11 ms) | **std::vector** (4.13 ms) |
-| **erase_middle** | **eastl::vector** (4.13 ms) | **std::vector** (4.32 ms) | **RG::K::Array** (4.39 ms) |
+| **push_back** | **eastl::vector** (0.72 ms) | **RG::K::Array** (0.86 ms) | **std::vector** (4.28 ms) |
+| **push_back_reserved** | **eastl::vector** (0.42 ms) | **std::vector** (0.44 ms) | **RG::K::Array** (0.89 ms) |
+| **iterate** | **eastl::vector** (1.26 ms) | **RG::K::Array** (1.27 ms) | **boost::vector** (1.28 ms) |
+| **copy** | **std::vector** (0.00 ms) | **eastl::vector** (0.17 ms) | **boost::vector** (0.18 ms) |
+| **insert_middle** | **std::vector** (4.02 ms) | **RG::K::Array** (4.10 ms) | **eastl::vector** (4.21 ms) |
+| **erase_middle** | **std::vector** (4.14 ms) | **RG::K::Array** (4.23 ms) | **eastl::vector** (4.28 ms) |
 
 <!-- endinclude -->
 
@@ -521,41 +521,41 @@ load factor > 2) против
 <!-- include: map/full/result.md -->
 | Operation | RG::K::Map | std::unordered_map | std::map | boost::unordered_map | eastl::hash_map |
 |---|---|---|---|---|---|
-| **insert** | 7.74 ms | 15.84 ms | 25.24 ms | 9.32 ms | 8.25 ms |
-| **insert_mean** | 8.14 ms | 11.53 ms | 26.23 ms | 10.19 ms | 7.95 ms |
-| **insert_median** | 8.01 ms | 11.20 ms | 25.67 ms | 10.11 ms | 7.92 ms |
-| **insert_stddev** | 0.61 ms | 1.64 ms | 1.48 ms | 0.87 ms | 0.24 ms |
+| **insert** | 8.56 ms | 9.32 ms | 27.24 ms | 9.88 ms | 8.28 ms |
+| **insert_mean** | 8.47 ms | 10.65 ms | 26.78 ms | 10.16 ms | 8.19 ms |
+| **insert_median** | 8.54 ms | 10.98 ms | 26.56 ms | 9.76 ms | 8.26 ms |
+| **insert_stddev** | 0.46 ms | 1.14 ms | 1.93 ms | 1.12 ms | 0.44 ms |
 | **insert_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **insert_dup** | 8.55 ms | 10.88 ms | 41.29 ms | 12.55 ms | 9.63 ms |
-| **insert_dup_mean** | 9.31 ms | 10.65 ms | 43.26 ms | 11.81 ms | 10.51 ms |
-| **insert_dup_median** | 9.22 ms | 10.02 ms | 44.10 ms | 11.93 ms | 10.51 ms |
-| **insert_dup_stddev** | 0.68 ms | 1.77 ms | 1.98 ms | 0.77 ms | 0.85 ms |
+| **insert_dup** | 9.63 ms | 10.89 ms | 32.87 ms | 11.38 ms | 10.06 ms |
+| **insert_dup_mean** | 9.97 ms | 10.10 ms | 34.60 ms | 10.85 ms | 11.24 ms |
+| **insert_dup_median** | 9.91 ms | 9.99 ms | 34.31 ms | 10.84 ms | 11.04 ms |
+| **insert_dup_stddev** | 0.74 ms | 0.64 ms | 1.86 ms | 0.48 ms | 0.70 ms |
 | **insert_dup_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **find** | 1.50 ms | 0.72 ms | 11.24 ms | 0.57 ms | 0.88 ms |
-| **find_mean** | 1.31 ms | 0.76 ms | 9.43 ms | 0.49 ms | 0.81 ms |
-| **find_median** | 1.21 ms | 0.76 ms | 9.09 ms | 0.49 ms | 0.77 ms |
-| **find_stddev** | 0.34 ms | 0.05 ms | 0.80 ms | 0.03 ms | 0.11 ms |
+| **find** | 1.01 ms | 0.73 ms | 7.65 ms | 0.48 ms | 0.73 ms |
+| **find_mean** | 1.06 ms | 0.74 ms | 7.76 ms | 0.46 ms | 0.81 ms |
+| **find_median** | 1.04 ms | 0.73 ms | 7.69 ms | 0.47 ms | 0.81 ms |
+| **find_stddev** | 0.06 ms | 0.03 ms | 0.19 ms | 0.02 ms | 0.07 ms |
 | **find_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **find_miss** | 1.30 ms | 0.77 ms | 24.95 ms | 0.35 ms | 0.71 ms |
-| **find_miss_mean** | 1.43 ms | 0.82 ms | 21.82 ms | 0.37 ms | 0.68 ms |
-| **find_miss_median** | 1.35 ms | 0.81 ms | 20.92 ms | 0.37 ms | 0.66 ms |
-| **find_miss_stddev** | 0.24 ms | 0.04 ms | 2.34 ms | 0.02 ms | 0.09 ms |
+| **find_miss** | 1.38 ms | 0.99 ms | 20.81 ms | 0.32 ms | 0.60 ms |
+| **find_miss_mean** | 1.29 ms | 0.83 ms | 18.61 ms | 0.35 ms | 0.62 ms |
+| **find_miss_median** | 1.31 ms | 0.79 ms | 17.65 ms | 0.36 ms | 0.62 ms |
+| **find_miss_stddev** | 0.08 ms | 0.09 ms | 1.68 ms | 0.01 ms | 0.02 ms |
 | **find_miss_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **erase** | 8.65 ms | 10.59 ms | 36.33 ms | 10.00 ms | 9.28 ms |
-| **erase_mean** | 9.17 ms | 10.09 ms | 35.85 ms | 9.96 ms | 8.98 ms |
-| **erase_median** | 9.05 ms | 9.99 ms | 36.07 ms | 9.95 ms | 8.88 ms |
-| **erase_stddev** | 0.89 ms | 0.46 ms | 2.20 ms | 0.56 ms | 1.19 ms |
+| **erase** | 8.39 ms | 9.45 ms | 29.73 ms | 9.39 ms | 8.55 ms |
+| **erase_mean** | 8.51 ms | 10.37 ms | 28.80 ms | 10.25 ms | 9.06 ms |
+| **erase_median** | 8.41 ms | 10.28 ms | 28.62 ms | 10.17 ms | 8.86 ms |
+| **erase_stddev** | 0.38 ms | 0.82 ms | 0.87 ms | 0.50 ms | 0.59 ms |
 | **erase_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **insert** | **RG::K::Map** (7.74 ms) | **eastl::hash_map** (8.25 ms) | **boost::unordered_map** (9.32 ms) |
-| **insert_dup** | **RG::K::Map** (8.55 ms) | **eastl::hash_map** (9.63 ms) | **std::unordered_map** (10.88 ms) |
-| **find** | **boost::unordered_map** (0.57 ms) | **std::unordered_map** (0.72 ms) | **eastl::hash_map** (0.88 ms) |
-| **find_miss** | **boost::unordered_map** (0.35 ms) | **eastl::hash_map** (0.71 ms) | **std::unordered_map** (0.77 ms) |
-| **erase** | **RG::K::Map** (8.65 ms) | **eastl::hash_map** (9.28 ms) | **boost::unordered_map** (10.00 ms) |
+| **insert** | **eastl::hash_map** (8.28 ms) | **RG::K::Map** (8.56 ms) | **std::unordered_map** (9.32 ms) |
+| **insert_dup** | **RG::K::Map** (9.63 ms) | **eastl::hash_map** (10.06 ms) | **std::unordered_map** (10.89 ms) |
+| **find** | **boost::unordered_map** (0.48 ms) | **eastl::hash_map** (0.73 ms) | **std::unordered_map** (0.73 ms) |
+| **find_miss** | **boost::unordered_map** (0.32 ms) | **eastl::hash_map** (0.60 ms) | **std::unordered_map** (0.99 ms) |
+| **erase** | **RG::K::Map** (8.39 ms) | **eastl::hash_map** (8.55 ms) | **boost::unordered_map** (9.39 ms) |
 
 <!-- endinclude -->
 
@@ -565,21 +565,21 @@ load factor > 2) против
 <!-- include: map/fast/result.md -->
 | Operation | RG::K::Map | std::unordered_map | std::map | boost::unordered_map | eastl::hash_map |
 |---|---|---|---|---|---|
-| **insert** | 8.84 ms | 9.76 ms | 24.80 ms | 9.78 ms | 13.47 ms |
-| **insert_dup** | 9.45 ms | 10.23 ms | 33.22 ms | 11.49 ms | 11.47 ms |
-| **find** | 1.03 ms | 0.76 ms | 8.03 ms | 0.48 ms | 0.74 ms |
-| **find_miss** | 1.41 ms | 0.91 ms | 18.40 ms | 0.45 ms | 0.64 ms |
-| **erase** | 9.44 ms | 10.06 ms | 28.63 ms | 9.54 ms | 8.39 ms |
+| **insert** | 9.39 ms | 10.80 ms | 26.28 ms | 9.92 ms | 8.36 ms |
+| **insert_dup** | 9.30 ms | 10.19 ms | 33.71 ms | 10.58 ms | 11.47 ms |
+| **find** | 1.03 ms | 0.72 ms | 8.58 ms | 0.44 ms | 0.79 ms |
+| **find_miss** | 2.04 ms | 0.82 ms | 13.33 ms | 0.36 ms | 0.68 ms |
+| **erase** | 9.58 ms | 11.17 ms | 29.66 ms | 10.57 ms | 8.65 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **insert** | **RG::K::Map** (8.84 ms) | **std::unordered_map** (9.76 ms) | **boost::unordered_map** (9.78 ms) |
-| **insert_dup** | **RG::K::Map** (9.45 ms) | **std::unordered_map** (10.23 ms) | **eastl::hash_map** (11.47 ms) |
-| **find** | **boost::unordered_map** (0.48 ms) | **eastl::hash_map** (0.74 ms) | **std::unordered_map** (0.76 ms) |
-| **find_miss** | **boost::unordered_map** (0.45 ms) | **eastl::hash_map** (0.64 ms) | **std::unordered_map** (0.91 ms) |
-| **erase** | **eastl::hash_map** (8.39 ms) | **RG::K::Map** (9.44 ms) | **boost::unordered_map** (9.54 ms) |
+| **insert** | **eastl::hash_map** (8.36 ms) | **RG::K::Map** (9.39 ms) | **boost::unordered_map** (9.92 ms) |
+| **insert_dup** | **RG::K::Map** (9.30 ms) | **std::unordered_map** (10.19 ms) | **boost::unordered_map** (10.58 ms) |
+| **find** | **boost::unordered_map** (0.44 ms) | **std::unordered_map** (0.72 ms) | **eastl::hash_map** (0.79 ms) |
+| **find_miss** | **boost::unordered_map** (0.36 ms) | **eastl::hash_map** (0.68 ms) | **std::unordered_map** (0.82 ms) |
+| **erase** | **eastl::hash_map** (8.65 ms) | **RG::K::Map** (9.58 ms) | **boost::unordered_map** (10.57 ms) |
 
 <!-- endinclude -->
 
@@ -612,41 +612,41 @@ Rinegine::Kernel::UniquePtr / SharedPtr Benchmark
 <!-- include: pointer/full/result.md -->
 | Operation | RG::K::UniquePtr | RG::K::SharedPtr | std::unique_ptr | eastl::unique_ptr | std::shared_ptr | boost::shared_ptr | eastl::shared_ptr |
 |---|---|---|---|---|---|---|---|
-| **unique_churn** | 1.78 ms | — | 3.29 ms | 3.31 ms | — | — | — |
-| **unique_churn_mean** | 1.92 ms | — | 3.22 ms | 3.22 ms | — | — | — |
-| **unique_churn_median** | 1.84 ms | — | 3.25 ms | 3.24 ms | — | — | — |
-| **unique_churn_stddev** | 0.25 ms | — | 0.13 ms | 0.07 ms | — | — | — |
+| **unique_churn** | 1.74 ms | — | 3.06 ms | 3.10 ms | — | — | — |
+| **unique_churn_mean** | 1.68 ms | — | 3.06 ms | 3.11 ms | — | — | — |
+| **unique_churn_median** | 1.69 ms | — | 3.07 ms | 3.09 ms | — | — | — |
+| **unique_churn_stddev** | 0.05 ms | — | 0.05 ms | 0.12 ms | — | — | — |
 | **unique_churn_cv** | 0.00 ms | — | 0.00 ms | 0.00 ms | — | — | — |
-| **unique_move** | 2.33 ms | — | 3.13 ms | 3.03 ms | — | — | — |
-| **unique_move_mean** | 1.88 ms | — | 3.24 ms | 3.25 ms | — | — | — |
-| **unique_move_median** | 1.81 ms | — | 3.18 ms | 3.22 ms | — | — | — |
-| **unique_move_stddev** | 0.21 ms | — | 0.18 ms | 0.30 ms | — | — | — |
+| **unique_move** | 1.68 ms | — | 3.23 ms | 2.91 ms | — | — | — |
+| **unique_move_mean** | 1.69 ms | — | 3.17 ms | 3.11 ms | — | — | — |
+| **unique_move_median** | 1.69 ms | — | 3.14 ms | 3.12 ms | — | — | — |
+| **unique_move_stddev** | 0.03 ms | — | 0.18 ms | 0.11 ms | — | — | — |
 | **unique_move_cv** | 0.00 ms | — | 0.00 ms | 0.00 ms | — | — | — |
-| **shared_churn** | — | 3.38 ms | — | — | 3.49 ms | 11.86 ms | 7.13 ms |
-| **shared_churn_mean** | — | 3.59 ms | — | — | 3.64 ms | 11.44 ms | 7.42 ms |
-| **shared_churn_median** | — | 3.54 ms | — | — | 3.60 ms | 11.46 ms | 7.11 ms |
-| **shared_churn_stddev** | — | 0.22 ms | — | — | 0.24 ms | 0.40 ms | 0.96 ms |
+| **shared_churn** | — | 4.12 ms | — | — | 3.42 ms | 11.49 ms | 6.97 ms |
+| **shared_churn_mean** | — | 3.62 ms | — | — | 3.49 ms | 11.60 ms | 6.93 ms |
+| **shared_churn_median** | — | 3.60 ms | — | — | 3.47 ms | 11.58 ms | 6.92 ms |
+| **shared_churn_stddev** | — | 0.22 ms | — | — | 0.17 ms | 0.49 ms | 0.22 ms |
 | **shared_churn_cv** | — | 0.00 ms | — | — | 0.00 ms | 0.00 ms | 0.00 ms |
-| **shared_copy** | — | 0.94 ms | — | — | 1.70 ms | 5.09 ms | 6.74 ms |
-| **shared_copy_mean** | — | 0.90 ms | — | — | 1.62 ms | 4.60 ms | 6.70 ms |
-| **shared_copy_median** | — | 0.90 ms | — | — | 1.61 ms | 4.53 ms | 6.68 ms |
-| **shared_copy_stddev** | — | 0.02 ms | — | — | 0.04 ms | 0.22 ms | 0.17 ms |
+| **shared_copy** | — | 0.89 ms | — | — | 1.61 ms | 4.30 ms | 6.60 ms |
+| **shared_copy_mean** | — | 0.88 ms | — | — | 1.60 ms | 4.47 ms | 7.06 ms |
+| **shared_copy_median** | — | 0.88 ms | — | — | 1.60 ms | 4.47 ms | 7.14 ms |
+| **shared_copy_stddev** | — | 0.01 ms | — | — | 0.01 ms | 0.07 ms | 0.27 ms |
 | **shared_copy_cv** | — | 0.00 ms | — | — | 0.00 ms | 0.00 ms | 0.00 ms |
-| **shared_obj64** | — | 1.81 ms | — | — | 1.84 ms | 5.52 ms | 3.67 ms |
-| **shared_obj64_mean** | — | 2.00 ms | — | — | 1.88 ms | 5.42 ms | 3.66 ms |
-| **shared_obj64_median** | — | 1.86 ms | — | — | 1.81 ms | 5.42 ms | 3.64 ms |
-| **shared_obj64_stddev** | — | 0.45 ms | — | — | 0.22 ms | 0.07 ms | 0.18 ms |
+| **shared_obj64** | — | 2.16 ms | — | — | 1.82 ms | 5.57 ms | 3.73 ms |
+| **shared_obj64_mean** | — | 1.86 ms | — | — | 1.83 ms | 5.41 ms | 3.59 ms |
+| **shared_obj64_median** | — | 1.81 ms | — | — | 1.83 ms | 5.37 ms | 3.58 ms |
+| **shared_obj64_stddev** | — | 0.15 ms | — | — | 0.06 ms | 0.11 ms | 0.06 ms |
 | **shared_obj64_cv** | — | 0.00 ms | — | — | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **unique_churn** | **RG::K::UniquePtr** (1.78 ms) | **std::unique_ptr** (3.29 ms) | **eastl::unique_ptr** (3.31 ms) |
-| **unique_move** | **RG::K::UniquePtr** (2.33 ms) | **eastl::unique_ptr** (3.03 ms) | **std::unique_ptr** (3.13 ms) |
-| **shared_churn** | **RG::K::SharedPtr** (3.38 ms) | **std::shared_ptr** (3.49 ms) | **eastl::shared_ptr** (7.13 ms) |
-| **shared_copy** | **RG::K::SharedPtr** (0.94 ms) | **std::shared_ptr** (1.70 ms) | **boost::shared_ptr** (5.09 ms) |
-| **shared_obj64** | **RG::K::SharedPtr** (1.81 ms) | **std::shared_ptr** (1.84 ms) | **eastl::shared_ptr** (3.67 ms) |
+| **unique_churn** | **RG::K::UniquePtr** (1.74 ms) | **std::unique_ptr** (3.06 ms) | **eastl::unique_ptr** (3.10 ms) |
+| **unique_move** | **RG::K::UniquePtr** (1.68 ms) | **eastl::unique_ptr** (2.91 ms) | **std::unique_ptr** (3.23 ms) |
+| **shared_churn** | **std::shared_ptr** (3.42 ms) | **RG::K::SharedPtr** (4.12 ms) | **eastl::shared_ptr** (6.97 ms) |
+| **shared_copy** | **RG::K::SharedPtr** (0.89 ms) | **std::shared_ptr** (1.61 ms) | **boost::shared_ptr** (4.30 ms) |
+| **shared_obj64** | **std::shared_ptr** (1.82 ms) | **RG::K::SharedPtr** (2.16 ms) | **eastl::shared_ptr** (3.73 ms) |
 
 <!-- endinclude -->
 
@@ -656,21 +656,21 @@ Rinegine::Kernel::UniquePtr / SharedPtr Benchmark
 <!-- include: pointer/fast/result.md -->
 | Operation | RG::K::UniquePtr | RG::K::SharedPtr | std::unique_ptr | eastl::unique_ptr | std::shared_ptr | boost::shared_ptr | eastl::shared_ptr |
 |---|---|---|---|---|---|---|---|
-| **unique_churn** | 1.96 ms | — | 3.09 ms | 3.02 ms | — | — | — |
-| **unique_move** | 1.95 ms | — | 3.31 ms | 3.00 ms | — | — | — |
-| **shared_churn** | — | 3.59 ms | — | — | 4.43 ms | 15.44 ms | 8.55 ms |
-| **shared_copy** | — | 0.93 ms | — | — | 2.70 ms | 4.68 ms | 6.66 ms |
-| **shared_obj64** | — | 1.93 ms | — | — | 1.94 ms | 5.39 ms | 3.71 ms |
+| **unique_churn** | 1.73 ms | — | 3.14 ms | 3.04 ms | — | — | — |
+| **unique_move** | 1.81 ms | — | 3.11 ms | 3.18 ms | — | — | — |
+| **shared_churn** | — | 3.68 ms | — | — | 3.47 ms | 12.02 ms | 6.88 ms |
+| **shared_copy** | — | 0.89 ms | — | — | 1.66 ms | 4.58 ms | 6.80 ms |
+| **shared_obj64** | — | 1.86 ms | — | — | 1.63 ms | 5.48 ms | 3.55 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **unique_churn** | **RG::K::UniquePtr** (1.96 ms) | **eastl::unique_ptr** (3.02 ms) | **std::unique_ptr** (3.09 ms) |
-| **unique_move** | **RG::K::UniquePtr** (1.95 ms) | **eastl::unique_ptr** (3.00 ms) | **std::unique_ptr** (3.31 ms) |
-| **shared_churn** | **RG::K::SharedPtr** (3.59 ms) | **std::shared_ptr** (4.43 ms) | **eastl::shared_ptr** (8.55 ms) |
-| **shared_copy** | **RG::K::SharedPtr** (0.93 ms) | **std::shared_ptr** (2.70 ms) | **boost::shared_ptr** (4.68 ms) |
-| **shared_obj64** | **RG::K::SharedPtr** (1.93 ms) | **std::shared_ptr** (1.94 ms) | **eastl::shared_ptr** (3.71 ms) |
+| **unique_churn** | **RG::K::UniquePtr** (1.73 ms) | **eastl::unique_ptr** (3.04 ms) | **std::unique_ptr** (3.14 ms) |
+| **unique_move** | **RG::K::UniquePtr** (1.81 ms) | **std::unique_ptr** (3.11 ms) | **eastl::unique_ptr** (3.18 ms) |
+| **shared_churn** | **std::shared_ptr** (3.47 ms) | **RG::K::SharedPtr** (3.68 ms) | **eastl::shared_ptr** (6.88 ms) |
+| **shared_copy** | **RG::K::SharedPtr** (0.89 ms) | **std::shared_ptr** (1.66 ms) | **boost::shared_ptr** (4.58 ms) |
+| **shared_obj64** | **std::shared_ptr** (1.63 ms) | **RG::K::SharedPtr** (1.86 ms) | **eastl::shared_ptr** (3.55 ms) |
 
 <!-- endinclude -->
 

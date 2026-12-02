@@ -1,38 +1,38 @@
 | Operation | RG::K::Map | std::unordered_map | std::map | boost::unordered_map | eastl::hash_map |
 |---|---|---|---|---|---|
-| **insert** | 7.74 ms | 15.84 ms | 25.24 ms | 9.32 ms | 8.25 ms |
-| **insert_mean** | 8.14 ms | 11.53 ms | 26.23 ms | 10.19 ms | 7.95 ms |
-| **insert_median** | 8.01 ms | 11.20 ms | 25.67 ms | 10.11 ms | 7.92 ms |
-| **insert_stddev** | 0.61 ms | 1.64 ms | 1.48 ms | 0.87 ms | 0.24 ms |
+| **insert** | 8.56 ms | 9.32 ms | 27.24 ms | 9.88 ms | 8.28 ms |
+| **insert_mean** | 8.47 ms | 10.65 ms | 26.78 ms | 10.16 ms | 8.19 ms |
+| **insert_median** | 8.54 ms | 10.98 ms | 26.56 ms | 9.76 ms | 8.26 ms |
+| **insert_stddev** | 0.46 ms | 1.14 ms | 1.93 ms | 1.12 ms | 0.44 ms |
 | **insert_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **insert_dup** | 8.55 ms | 10.88 ms | 41.29 ms | 12.55 ms | 9.63 ms |
-| **insert_dup_mean** | 9.31 ms | 10.65 ms | 43.26 ms | 11.81 ms | 10.51 ms |
-| **insert_dup_median** | 9.22 ms | 10.02 ms | 44.10 ms | 11.93 ms | 10.51 ms |
-| **insert_dup_stddev** | 0.68 ms | 1.77 ms | 1.98 ms | 0.77 ms | 0.85 ms |
+| **insert_dup** | 9.63 ms | 10.89 ms | 32.87 ms | 11.38 ms | 10.06 ms |
+| **insert_dup_mean** | 9.97 ms | 10.10 ms | 34.60 ms | 10.85 ms | 11.24 ms |
+| **insert_dup_median** | 9.91 ms | 9.99 ms | 34.31 ms | 10.84 ms | 11.04 ms |
+| **insert_dup_stddev** | 0.74 ms | 0.64 ms | 1.86 ms | 0.48 ms | 0.70 ms |
 | **insert_dup_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **find** | 1.50 ms | 0.72 ms | 11.24 ms | 0.57 ms | 0.88 ms |
-| **find_mean** | 1.31 ms | 0.76 ms | 9.43 ms | 0.49 ms | 0.81 ms |
-| **find_median** | 1.21 ms | 0.76 ms | 9.09 ms | 0.49 ms | 0.77 ms |
-| **find_stddev** | 0.34 ms | 0.05 ms | 0.80 ms | 0.03 ms | 0.11 ms |
+| **find** | 1.01 ms | 0.73 ms | 7.65 ms | 0.48 ms | 0.73 ms |
+| **find_mean** | 1.06 ms | 0.74 ms | 7.76 ms | 0.46 ms | 0.81 ms |
+| **find_median** | 1.04 ms | 0.73 ms | 7.69 ms | 0.47 ms | 0.81 ms |
+| **find_stddev** | 0.06 ms | 0.03 ms | 0.19 ms | 0.02 ms | 0.07 ms |
 | **find_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **find_miss** | 1.30 ms | 0.77 ms | 24.95 ms | 0.35 ms | 0.71 ms |
-| **find_miss_mean** | 1.43 ms | 0.82 ms | 21.82 ms | 0.37 ms | 0.68 ms |
-| **find_miss_median** | 1.35 ms | 0.81 ms | 20.92 ms | 0.37 ms | 0.66 ms |
-| **find_miss_stddev** | 0.24 ms | 0.04 ms | 2.34 ms | 0.02 ms | 0.09 ms |
+| **find_miss** | 1.38 ms | 0.99 ms | 20.81 ms | 0.32 ms | 0.60 ms |
+| **find_miss_mean** | 1.29 ms | 0.83 ms | 18.61 ms | 0.35 ms | 0.62 ms |
+| **find_miss_median** | 1.31 ms | 0.79 ms | 17.65 ms | 0.36 ms | 0.62 ms |
+| **find_miss_stddev** | 0.08 ms | 0.09 ms | 1.68 ms | 0.01 ms | 0.02 ms |
 | **find_miss_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
-| **erase** | 8.65 ms | 10.59 ms | 36.33 ms | 10.00 ms | 9.28 ms |
-| **erase_mean** | 9.17 ms | 10.09 ms | 35.85 ms | 9.96 ms | 8.98 ms |
-| **erase_median** | 9.05 ms | 9.99 ms | 36.07 ms | 9.95 ms | 8.88 ms |
-| **erase_stddev** | 0.89 ms | 0.46 ms | 2.20 ms | 0.56 ms | 1.19 ms |
+| **erase** | 8.39 ms | 9.45 ms | 29.73 ms | 9.39 ms | 8.55 ms |
+| **erase_mean** | 8.51 ms | 10.37 ms | 28.80 ms | 10.25 ms | 9.06 ms |
+| **erase_median** | 8.41 ms | 10.28 ms | 28.62 ms | 10.17 ms | 8.86 ms |
+| **erase_stddev** | 0.38 ms | 0.82 ms | 0.87 ms | 0.50 ms | 0.59 ms |
 | **erase_cv** | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms | 0.00 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **insert** | **RG::K::Map** (7.74 ms) | **eastl::hash_map** (8.25 ms) | **boost::unordered_map** (9.32 ms) |
-| **insert_dup** | **RG::K::Map** (8.55 ms) | **eastl::hash_map** (9.63 ms) | **std::unordered_map** (10.88 ms) |
-| **find** | **boost::unordered_map** (0.57 ms) | **std::unordered_map** (0.72 ms) | **eastl::hash_map** (0.88 ms) |
-| **find_miss** | **boost::unordered_map** (0.35 ms) | **eastl::hash_map** (0.71 ms) | **std::unordered_map** (0.77 ms) |
-| **erase** | **RG::K::Map** (8.65 ms) | **eastl::hash_map** (9.28 ms) | **boost::unordered_map** (10.00 ms) |
+| **insert** | **eastl::hash_map** (8.28 ms) | **RG::K::Map** (8.56 ms) | **std::unordered_map** (9.32 ms) |
+| **insert_dup** | **RG::K::Map** (9.63 ms) | **eastl::hash_map** (10.06 ms) | **std::unordered_map** (10.89 ms) |
+| **find** | **boost::unordered_map** (0.48 ms) | **eastl::hash_map** (0.73 ms) | **std::unordered_map** (0.73 ms) |
+| **find_miss** | **boost::unordered_map** (0.32 ms) | **eastl::hash_map** (0.60 ms) | **std::unordered_map** (0.99 ms) |
+| **erase** | **RG::K::Map** (8.39 ms) | **eastl::hash_map** (8.55 ms) | **boost::unordered_map** (9.39 ms) |
 

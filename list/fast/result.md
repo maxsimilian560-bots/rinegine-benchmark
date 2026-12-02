@@ -1,20 +1,20 @@
 | Operation | RG::K::LIST | std::list | std::forward_list | boost::list | eastl::list |
 |---|---|---|---|---|---|
-| **push_back** | 8.75 ms | 48.62 ms | 50.63 ms | 7.37 ms | 43.93 ms |
-| **push_front** | 8.12 ms | 30.58 ms | 32.42 ms | 5.27 ms | 27.68 ms |
-| **insert_middle** | 4.41 ms | 15.95 ms | 23.51 ms | 2.67 ms | 15.56 ms |
-| **erase_middle** | 4.53 ms | 23.46 ms | 21.74 ms | 2.29 ms | 19.29 ms |
-| **iterate** | 2.28 ms | 2.45 ms | 2.50 ms | 1.98 ms | 2.28 ms |
-| **clear** | 8.81 ms | 49.53 ms | 50.09 ms | 5.35 ms | 43.18 ms |
+| **push_back** | 11.08 ms | 47.20 ms | 44.80 ms | 5.38 ms | 47.33 ms |
+| **push_front** | 8.25 ms | 33.49 ms | 38.14 ms | 4.94 ms | 28.75 ms |
+| **insert_middle** | 6.10 ms | 14.69 ms | 14.77 ms | 2.48 ms | 15.69 ms |
+| **erase_middle** | 4.57 ms | 21.05 ms | 22.13 ms | 2.52 ms | 18.36 ms |
+| **iterate** | 2.19 ms | 2.39 ms | 2.28 ms | 2.06 ms | 2.27 ms |
+| **clear** | 8.05 ms | 40.49 ms | 68.68 ms | 4.96 ms | 56.42 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **push_back** | **boost::list** (7.37 ms) | **RG::K::LIST** (8.75 ms) | **eastl::list** (43.93 ms) |
-| **push_front** | **boost::list** (5.27 ms) | **RG::K::LIST** (8.12 ms) | **eastl::list** (27.68 ms) |
-| **insert_middle** | **boost::list** (2.67 ms) | **RG::K::LIST** (4.41 ms) | **eastl::list** (15.56 ms) |
-| **erase_middle** | **boost::list** (2.29 ms) | **RG::K::LIST** (4.53 ms) | **eastl::list** (19.29 ms) |
-| **iterate** | **boost::list** (1.98 ms) | **RG::K::LIST** (2.28 ms) | **eastl::list** (2.28 ms) |
-| **clear** | **boost::list** (5.35 ms) | **RG::K::LIST** (8.81 ms) | **eastl::list** (43.18 ms) |
+| **push_back** | **boost::list** (5.38 ms) | **RG::K::LIST** (11.08 ms) | **std::forward_list** (44.80 ms) |
+| **push_front** | **boost::list** (4.94 ms) | **RG::K::LIST** (8.25 ms) | **eastl::list** (28.75 ms) |
+| **insert_middle** | **boost::list** (2.48 ms) | **RG::K::LIST** (6.10 ms) | **std::list** (14.69 ms) |
+| **erase_middle** | **boost::list** (2.52 ms) | **RG::K::LIST** (4.57 ms) | **eastl::list** (18.36 ms) |
+| **iterate** | **boost::list** (2.06 ms) | **RG::K::LIST** (2.19 ms) | **eastl::list** (2.27 ms) |
+| **clear** | **boost::list** (4.96 ms) | **RG::K::LIST** (8.05 ms) | **std::list** (40.49 ms) |
 
