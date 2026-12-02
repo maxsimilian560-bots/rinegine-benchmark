@@ -11,13 +11,14 @@ set {
     bit = "64",
     run = false,
     name = "benchmark_runner",
-    include = "-I../Rinegine -I../../EASTL/include -I/usr/include ",       //[TODO]
-    libs = "-L../Rinegine -L/usr/lib",             //[TODO]
-    link = " -lrg-kernel -lbenchmark_main -lbenchmark -lpthread ",         //[TODO]
+    include = "-I../Rinegine -Ivendor/EASTL/include -Ivendor/EASTL/include/Common -I/usr/include ",
+    libs = "-Lbuild -L/usr/lib",
+    link = " -lrg-kernel-bench -lEASTL -lbenchmark -lpthread -ldl ",
   }
 },
 add{
   var{
-    flags = "-DEASTL_DEBUG=0 -DEASTL_NO_DEBUG_TRACKING=1 -O3 -march=native -std=c++23 -Wall -Wextra  "  //[TODO]
+    flags = "-DRG_WIP -DEASTL_DEBUG=0 -O3 -march=native -std=c++23 -Wall -Wextra  "
   }
 }
+// CI (ubuntu): зависимости через apt + vendor/EASTL; каноническая сборка — bash build.sh.

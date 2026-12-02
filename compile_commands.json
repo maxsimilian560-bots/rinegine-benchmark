@@ -2,21 +2,25 @@
   {
     "file": "benchmark.cpp",
     "arguments": [
-      "/usr/bin/g++",
+      "/usr/bin/clang++",
       "benchmark.cpp",
+      "-DRG_WIP",
       "-DEASTL_DEBUG=0",
-      "-DEASTL_NO_DEBUG_TRACKING=1",
       "-O3",
       "-march=native",
       "-std=c++23",
       "-Wall",
       "-Wextra",
       "-I../Rinegine/",
-      "-I/usr/local/include",
+      "-Ivendor/boost/usr/include",
+      "-Ivendor/benchmark/usr/include",
+      "-Ivendor/EASTL/include",
+      "-Ivendor/EASTL/include/Common",
+      "-c",
       "-o",
-      "benchmark_runner"
+      "build/benchmark.o"
     ],
-    "directory": "/home/maxsimilian560/Rinemest/rinegine-benchmark",
-    "output": "benchmark_runner"
+    "directory": "/home/ai_agent/workspace/rinegine-benchmark",
+    "output": "build/benchmark.o"
   }
 ]

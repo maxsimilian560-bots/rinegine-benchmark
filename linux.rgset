@@ -12,15 +12,14 @@ set {
     bit = "64",
     run = false,
     name = "benchmark_runner",
-    include = "-I../Rinegine/ -I/usr/local/include",       //[TODO]
-    libs = "-L../Rinegine/ -L/usr/local/lib",             //[TODO]
-    link = " -lrg-kernel -lbenchmark_main -lbenchmark -lpthread ",         //[TODO]
+    include = "-I../Rinegine/ -Ivendor/boost/usr/include -Ivendor/benchmark/usr/include -Ivendor/EASTL/include -Ivendor/EASTL/include/Common",
+    libs = "-Lbuild -Lvendor/benchmark/usr/lib",
+    link = " -lrg-kernel-bench -lEASTL -lbenchmark -lpthread -ldl ",
   }
 },
 add{
   var{
-    // flags = "-O3 -march=native -std=c++23 -Wall -Wextra"  //[TODO]
-    // flags = " -DRG_DEBUG -g -O3 -march=native -std=c++23 -Wall -Wextra "  //[TODO]
-    flags = " -g -DEASTL_DEBUG=0 -DEASTL_NO_DEBUG_TRACKING=1 -O3 -march=native -std=c++23 -Wall -Wextra "  //[TODO]
+    flags = "-DRG_WIP -DEASTL_DEBUG=0 -O3 -march=native -std=c++23 -Wall -Wextra"
   }
 }
+// Каноническая сборка — bash build.sh (путь -S → assemble → link, как у WIP-ядра).

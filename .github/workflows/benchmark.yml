@@ -26,46 +26,34 @@ jobs:
         with:
           path: benchmark
 
-      - name: Checkout Rinegine
+      - name: Checkout Rinegine (fork, wip)
         uses: actions/checkout@v4
         with:
-          repository: maxsimilian560/Rinegine
+          repository: maxsimilian560-bots/Rinegine
           ref: wip
           path: Rinegine
-          token: ${{ secrets.benchmark_token }}
+
       - name: Install deps
         run: |
-          sudo apt-get update && sudo apt-get install -y cmake g++ libboost-dev libbenchmark-dev python3
-          git clone --depth 1 https://github.com/electronicarts/EASTL.git ../EASTL
-          git clone --depth 1 https://github.com/electronicarts/EABase.git ../EABase
-          mv ../EABase/include/Common/EABase ../EASTL/include/
-      - name: Preparation
-        working-directory: benchmark
-        run: |
-          git pull --force
-      - name: Preparation2
-        working-directory: Rinegine
-        run: |
-          git pull origin wip --force
-          rm -rf ./*
-          git reset --hard origin/wip 
-          git pull origin wip --force
-          echo linux-kernel | ./bin/rgcmd
+          sudo apt-get update && sudo apt-get install -y g++ libboost-dev libbenchmark-dev python3
+          git clone --depth 1 https://github.com/electronicarts/EASTL.git benchmark/vendor/EASTL
+          git clone --depth 1 https://github.com/electronicarts/EABase.git benchmark/vendor/EABase
+          mkdir -p benchmark/vendor/EASTL/include/Common
+          cp -r benchmark/vendor/EABase/include/Common/EABase benchmark/vendor/EASTL/include/Common/
+
       - name: Build
         working-directory: benchmark
-        run: |
-          echo ub_linux | ../Rinegine/bin/rgcmd
+        run: bash build.sh
 
       - name: Run benchmarks
         working-directory: benchmark
-        run: |
-          sh ./run.sh
-        
+        run: bash run.sh
+
       - name: Commit results
         working-directory: benchmark
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md ./list/.
+          git add README.md benchmark_runner list allocator string array map pointer
           git diff --cached --quiet || git commit -m "update benchmark results"
           git push

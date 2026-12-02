@@ -1,6 +1,10 @@
 # Build artifacts
 *.o
 *.a
+build/
+
+# Vendored deps (setup_deps.sh)
+vendor/
 
 # Logs
 Logs/

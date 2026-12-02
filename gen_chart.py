@@ -1,17 +1,58 @@
 #!/usr/bin/env python3
-"""Generate a beautiful SVG line chart from Google Benchmark JSON."""
+"""Generate a beautiful SVG line chart from Google Benchmark JSON.
+
+Usage: gen_chart.py <input.json> <RESULTS.md> <chart.svg> [section-title]
+Библиотеки определяются автоматически из имён lib/op (RG::* всегда первые).
+Стиль графиков — как в эталонной list-секции (тёмная тема, лог-шкала).
+"""
 import json, sys, math, os
 
 # Fix Unicode encoding on Windows console
 if sys.platform == 'win32':
     sys.stdout.reconfigure(encoding='utf-8')
 
+# Палитра: известные библиотеки + запасные цвета для новых.
+KNOWN_COLORS = {
+    "RG::K::LIST":          "#58a6ff",
+    "RG::K::Allocator":     "#58a6ff",
+    "RG::K::String":        "#58a6ff",
+    "RG::K::Array":         "#58a6ff",
+    "RG::K::Map":           "#58a6ff",
+    "RG::K::UniquePtr":     "#58a6ff",
+    "RG::K::SharedPtr":     "#79c0ff",
+    "std::list":            "#FF9800",
+    "std::forward_list":    "#4CAF50",
+    "std::string":          "#FF9800",
+    "std::vector":          "#FF9800",
+    "std::unordered_map":   "#FF9800",
+    "std::map":             "#FFB74D",
+    "std::unique_ptr":      "#FF9800",
+    "std::shared_ptr":      "#FFB74D",
+    "::operator new":       "#FF9800",
+    "malloc":               "#FFB74D",
+    "boost::list":          "#BB86FC",
+    "boost::pool":          "#BB86FC",
+    "boost::string":        "#BB86FC",
+    "boost::vector":        "#BB86FC",
+    "boost::unordered_map": "#BB86FC",
+    "boost::shared_ptr":    "#BB86FC",
+    "eastl::list":          "#F472B6",
+    "eastl::allocator":     "#F472B6",
+    "eastl::string":        "#F472B6",
+    "eastl::vector":        "#F472B6",
+    "eastl::hash_map":      "#F472B6",
+    "eastl::unique_ptr":    "#F472B6",
+    "eastl::shared_ptr":    "#F9A8D4",
+}
+FALLBACK_COLORS = ["#2DD4BF", "#FACC15", "#A3E635", "#FB7185", "#38BDF8", "#C084FC"]
+
 def main():
     if len(sys.argv) < 4:
-        print(f"Usage: {sys.argv[0]} <input.json> <RESULTS.md> <chart.svg>")
+        print(f"Usage: {sys.argv[0]} <input.json> <RESULTS.md> <chart.svg> [section-title]")
         sys.exit(1)
 
     json_path, md_path, svg_path = sys.argv[1], sys.argv[2], sys.argv[3]
+    section_title = sys.argv[4] if len(sys.argv) > 4 else None
 
     with open(json_path) as f:
         data = json.load(f)
@@ -19,8 +60,9 @@ def main():
     benchmarks = data.get("benchmarks", [])
     context = data.get("context", {})
 
-    # Group: {op: {lib: time_ms}}
+    # Group: {op: {lib: time_ms}}; порядок библиотек — RG::* первые.
     ops = {}
+    lib_order = []
     for b in benchmarks:
         name = b["name"]
         if "/" in name:
@@ -28,16 +70,22 @@ def main():
         else:
             lib = op = name
         ops.setdefault(op, {})[lib] = b.get("real_time", 0) / 1e6
+        if lib not in lib_order:
+            lib_order.append(lib)
+    libs = sorted(lib_order, key=lambda l: (0 if l.startswith("RG::") else 1, lib_order.index(l)))
+    lib_colors = {}
+    fallback_i = 0
+    for lib in libs:
+        if lib in KNOWN_COLORS:
+            lib_colors[lib] = KNOWN_COLORS[lib]
+        else:
+            lib_colors[lib] = FALLBACK_COLORS[fallback_i % len(FALLBACK_COLORS)]
+            fallback_i += 1
+    if section_title is None:
+        rg = [l for l in libs if l.startswith("RG::")]
+        section_title = (rg[0] if rg else libs[0]) + " Benchmark"
 
     op_labels = list(ops.keys())
-    libs = ["RG::K::LIST", "std::list", "std::forward_list", "boost::list", "eastl::list"]
-    lib_colors = {
-        "RG::K::LIST":        "#58a6ff",
-        "std::list":       "#FF9800",
-        "std::forward_list": "#4CAF50",
-        "boost::list":     "#BB86FC",
-        "eastl::list":     "#F472B6",
-    }
 
     # ── Markdown table ────────────────────────────────────
     header = "| Operation | " + " | ".join(libs) + " |"
@@ -190,17 +238,20 @@ def main():
     # Y axis label
     s.append(f'<text x="14" y="{chart_y + chart_h/2}" text-anchor="middle" fill="#484f58" font-size="11" transform="rotate(-90,14,{chart_y + chart_h/2})">Time (ms)</text>')
 
-    # Legend
+    # Legend (перенос на 2 строки, если библиотек больше 5)
+    per_row = 5 if len(libs) > 5 else len(libs)
     lx = PAD["left"] + 10
     ly = PAD["top"] + 14
     for j, lib in enumerate(libs):
-        cx = lx + j * 155
-        s.append(f'<circle cx="{cx}" cy="{ly}" r="5" fill="{lib_colors[lib]}"/>')
-        s.append(f'<text x="{cx+10}" y="{ly+4}" fill="#c9d1d9" font-size="12">{lib}</text>')
+        row, col = divmod(j, per_row)
+        cx = lx + col * 175
+        cy = ly + row * 16
+        s.append(f'<circle cx="{cx}" cy="{cy}" r="5" fill="{lib_colors[lib]}"/>')
+        s.append(f'<text x="{cx+10}" y="{cy+4}" fill="#c9d1d9" font-size="12">{lib}</text>')
 
     # Title
     date_str = context.get("date", "unknown")[:10]
-    s.append(f'<text x="{W/2}" y="20" text-anchor="middle" fill="#58a6ff" font-size="15" font-weight="700">RG::K::LIST Benchmark — {date_str}</text>')
+    s.append(f'<text x="{W/2}" y="20" text-anchor="middle" fill="#58a6ff" font-size="15" font-weight="700">{section_title} — {date_str}</text>')
 
     s.append('</svg>')
 
@@ -228,7 +279,7 @@ def main():
             print(f"✅ README.md updated")
     except Exception as e:
         print(f"⚠ Could not update README.md: {e}")
-        
+
     print(f"✅ {md_path} + {svg_path} generated")
 
 if __name__ == "__main__":

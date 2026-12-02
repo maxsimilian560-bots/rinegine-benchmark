@@ -11,14 +11,15 @@ set {
     bit = "64",
     run = false,
     name = "benchmark_runner",
-    include = " -I../Rinegine/ -IC:/PROGRA~2/BENCHM~1/include -IC:/PROGRA~2/BOOST_~1 -IC:/PROGRA~2/EASTL/include",       //[TODO] may not work
-    libs = "-L../Rinegine -LC:/PROGRA~2/BENCHM~1/lib ",             //[TODO] may not work
-    link = " -lrg-kernel -lbenchmark_main -lbenchmark -lpthread -lshlwapi",         //[TODO]
+    include = " -I../Rinegine/ -Ivendor/EASTL/include -Ivendor/EASTL/include/Common -IC:/PROGRA~2/BENCHM~1/include -IC:/PROGRA~2/BOOST_~1",       //[TODO] may not work
+    libs = "-Lbuild -LC:/PROGRA~2/BENCHM~1/lib ",             //[TODO] may not work
+    link = " -lrg-kernel-bench -lEASTL -lbenchmark -lpthread -lshlwapi",         //[TODO]
   }
 },
 add{
   var{
-    flags = "-DEASTL_DEBUG=0 -DEASTL_NO_DEBUG_TRACKING=1 -O3 -march=native -std=c++23 -Wall -Wextra "  //[TODO]
-    // flags = "-O3 -march=native -std=c++23 -Wall -Wextra"  //[TODO]
+    flags = "-DRG_WIP -DEASTL_DEBUG=0 -O3 -march=native -std=c++23 -Wall -Wextra "  //[TODO]
   }
 }
+// Windows: собрать WIP-ядро (tests/modules-wip/Kernel) и EASTL (build/libEASTL.a),
+// зависимости Google Benchmark/Boost — системные или vendor/.
