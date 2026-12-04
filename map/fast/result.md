@@ -1,18 +1,18 @@
 | Operation | RG::K::Map | std::unordered_map | std::map | boost::unordered_map | eastl::hash_map |
 |---|---|---|---|---|---|
-| **insert** | 6.68 ms | 10.63 ms | 25.25 ms | 8.33 ms | 7.27 ms |
-| **insert_dup** | 6.63 ms | 9.04 ms | 31.37 ms | 10.22 ms | 8.98 ms |
-| **find** | 0.63 ms | 0.67 ms | 8.74 ms | 0.45 ms | 0.71 ms |
-| **find_miss** | 0.62 ms | 0.76 ms | 25.42 ms | 0.32 ms | 0.60 ms |
-| **erase** | 6.00 ms | 8.84 ms | 38.95 ms | 10.21 ms | 8.79 ms |
+| **insert** | 1.05 ms | 2.48 ms | 10.38 ms | 2.31 ms | 1.85 ms |
+| **insert_dup** | 1.29 ms | 2.11 ms | 12.18 ms | 2.59 ms | 2.45 ms |
+| **find** | 0.18 ms | 0.15 ms | 2.10 ms | 0.11 ms | 0.15 ms |
+| **find_miss** | 0.16 ms | 0.19 ms | 11.45 ms | 0.08 ms | 0.14 ms |
+| **erase** | 1.25 ms | 2.16 ms | 9.57 ms | 2.47 ms | 1.96 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **insert** | **RG::K::Map** (6.68 ms) | **eastl::hash_map** (7.27 ms) | **boost::unordered_map** (8.33 ms) |
-| **insert_dup** | **RG::K::Map** (6.63 ms) | **eastl::hash_map** (8.98 ms) | **std::unordered_map** (9.04 ms) |
-| **find** | **boost::unordered_map** (0.45 ms) | **RG::K::Map** (0.63 ms) | **std::unordered_map** (0.67 ms) |
-| **find_miss** | **boost::unordered_map** (0.32 ms) | **eastl::hash_map** (0.60 ms) | **RG::K::Map** (0.62 ms) |
-| **erase** | **RG::K::Map** (6.00 ms) | **eastl::hash_map** (8.79 ms) | **std::unordered_map** (8.84 ms) |
+| **insert** | **RG::K::Map** (1.05 ms) | **eastl::hash_map** (1.85 ms) | **boost::unordered_map** (2.31 ms) |
+| **insert_dup** | **RG::K::Map** (1.29 ms) | **std::unordered_map** (2.11 ms) | **eastl::hash_map** (2.45 ms) |
+| **find** | **boost::unordered_map** (0.11 ms) | **eastl::hash_map** (0.15 ms) | **std::unordered_map** (0.15 ms) |
+| **find_miss** | **boost::unordered_map** (0.08 ms) | **eastl::hash_map** (0.14 ms) | **RG::K::Map** (0.16 ms) |
+| **erase** | **RG::K::Map** (1.25 ms) | **eastl::hash_map** (1.96 ms) | **std::unordered_map** (2.16 ms) |
 
