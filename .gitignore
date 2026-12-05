@@ -12,3 +12,8 @@ logs/
 
 # IDE
 .vscode/
+
+# служебный бинарь старого ядра для A/B
+benchmark_old
+benchmark_sso_keep
+benchmark_new_keep
