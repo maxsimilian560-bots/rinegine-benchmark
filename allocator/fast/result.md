@@ -1,16 +1,16 @@
 | Operation | RG::K::Allocator | ::operator new | malloc | boost::pool | eastl::allocator |
 |---|---|---|---|---|---|
-| **alloc_dealloc_64** | 0.44 ms | 1.04 ms | 0.68 ms | 2.12 ms | 1.10 ms |
-| **alloc_dealloc_1k** | 0.22 ms | 0.43 ms | 0.29 ms | 13.80 ms | 0.51 ms |
-| **alloc_dealloc_mixed** | 0.24 ms | 0.85 ms | 0.73 ms | 16.55 ms | 0.85 ms |
-| **alloc_batch** | 0.02 ms | 0.38 ms | 0.38 ms | 0.12 ms | 0.39 ms |
+| **alloc_dealloc_64** | 1.53 ms | 2.78 ms | 2.67 ms | 12.31 ms | 4.02 ms |
+| **alloc_dealloc_1k** | 0.91 ms | 1.50 ms | 1.24 ms | 33.77 ms | 2.14 ms |
+| **alloc_dealloc_mixed** | 1.15 ms | 3.58 ms | 2.68 ms | 36.13 ms | 3.02 ms |
+| **alloc_batch** | 0.12 ms | 2.45 ms | 1.25 ms | 0.54 ms | 1.20 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **alloc_dealloc_64** | **RG::K::Allocator** (0.44 ms) | **malloc** (0.68 ms) | **::operator new** (1.04 ms) |
-| **alloc_dealloc_1k** | **RG::K::Allocator** (0.22 ms) | **malloc** (0.29 ms) | **::operator new** (0.43 ms) |
-| **alloc_dealloc_mixed** | **RG::K::Allocator** (0.24 ms) | **malloc** (0.73 ms) | **::operator new** (0.85 ms) |
-| **alloc_batch** | **RG::K::Allocator** (0.02 ms) | **boost::pool** (0.12 ms) | **::operator new** (0.38 ms) |
+| **alloc_dealloc_64** | **RG::K::Allocator** (1.53 ms) | **malloc** (2.67 ms) | **::operator new** (2.78 ms) |
+| **alloc_dealloc_1k** | **RG::K::Allocator** (0.91 ms) | **malloc** (1.24 ms) | **::operator new** (1.50 ms) |
+| **alloc_dealloc_mixed** | **RG::K::Allocator** (1.15 ms) | **malloc** (2.68 ms) | **eastl::allocator** (3.02 ms) |
+| **alloc_batch** | **RG::K::Allocator** (0.12 ms) | **boost::pool** (0.54 ms) | **eastl::allocator** (1.20 ms) |
 

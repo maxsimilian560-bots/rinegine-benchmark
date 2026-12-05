@@ -1,20 +1,20 @@
 | Operation | RG::K::String | std::string | boost::string | eastl::string |
 |---|---|---|---|---|
-| **append_char** | 0.19 ms | 0.88 ms | 1.31 ms | 0.57 ms |
-| **append_str** | 0.07 ms | 1.11 ms | 0.77 ms | 0.14 ms |
-| **construct** | 0.24 ms | 0.01 ms | 0.46 ms | 0.25 ms |
-| **copy** | 0.42 ms | 0.18 ms | 0.30 ms | 0.19 ms |
-| **find** | 0.60 ms | 0.55 ms | 24.50 ms | 24.77 ms |
-| **iterate** | 0.02 ms | 0.02 ms | 0.02 ms | 0.02 ms |
+| **append_char** | 1.19 ms | 2.12 ms | 2.93 ms | 2.52 ms |
+| **append_str** | 0.33 ms | 3.18 ms | 6.38 ms | 0.75 ms |
+| **construct** | 0.26 ms | 0.02 ms | 2.13 ms | 0.87 ms |
+| **copy** | 45.21 ms | 1.60 ms | 9.24 ms | 1.28 ms |
+| **find** | 5.71 ms | 4.47 ms | 83.77 ms | 96.18 ms |
+| **iterate** | 0.28 ms | 0.29 ms | 0.33 ms | 0.28 ms |
 
 ### 🏆 Лидеры по операциям
 
 | Operation | 🥇 1-е место | 🥈 2-е место | 🥉 3-е место |
 |---|---|---|---|
-| **append_char** | **RG::K::String** (0.19 ms) | **eastl::string** (0.57 ms) | **std::string** (0.88 ms) |
-| **append_str** | **RG::K::String** (0.07 ms) | **eastl::string** (0.14 ms) | **boost::string** (0.77 ms) |
-| **construct** | **std::string** (0.01 ms) | **RG::K::String** (0.24 ms) | **eastl::string** (0.25 ms) |
-| **copy** | **std::string** (0.18 ms) | **eastl::string** (0.19 ms) | **boost::string** (0.30 ms) |
-| **find** | **std::string** (0.55 ms) | **RG::K::String** (0.60 ms) | **boost::string** (24.50 ms) |
-| **iterate** | **eastl::string** (0.02 ms) | **std::string** (0.02 ms) | **RG::K::String** (0.02 ms) |
+| **append_char** | **RG::K::String** (1.19 ms) | **std::string** (2.12 ms) | **eastl::string** (2.52 ms) |
+| **append_str** | **RG::K::String** (0.33 ms) | **eastl::string** (0.75 ms) | **std::string** (3.18 ms) |
+| **construct** | **std::string** (0.02 ms) | **RG::K::String** (0.26 ms) | **eastl::string** (0.87 ms) |
+| **copy** | **eastl::string** (1.28 ms) | **std::string** (1.60 ms) | **boost::string** (9.24 ms) |
+| **find** | **std::string** (4.47 ms) | **RG::K::String** (5.71 ms) | **boost::string** (83.77 ms) |
+| **iterate** | **eastl::string** (0.28 ms) | **RG::K::String** (0.28 ms) | **std::string** (0.29 ms) |
 
